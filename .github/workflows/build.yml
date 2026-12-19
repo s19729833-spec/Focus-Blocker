@@ -24,7 +24,7 @@ jobs:
           gradle-version: '8.7'
 
       - name: Build Debug APK
-        run: ./gradlew :app:assembleDebug
+        run: gradlew :app:assembleDebug
 
       
 
