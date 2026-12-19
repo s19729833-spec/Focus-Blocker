@@ -22,7 +22,7 @@ jobs:
           gradle-version: '8.7'
 
       - name: Build Debug APK
-        run:./gradlew assemble debug
+       run:./gradlew assemble debug
 
       - name: Upload APK
         uses: actions/upload-artifact@v4
